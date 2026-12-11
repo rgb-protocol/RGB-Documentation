@@ -22,7 +22,7 @@ Where:
 * `mpc_tag = urn:ubideco:mpc:commitment#2024-01-31` follows the [RGB tagging conventions](../annexes/commitments.md#specific-rgb-consensus-commitments).
 * `depth` is the depth of the tree, encoded as a single byte.
 * `cofactor` is the value used to obtain distinct positions for the contracts in the tree, encoded as a 16-bit little-endian unsigned integer (see [MPC Tree Construction](#mpc-tree-construction)).
-* `mpc::Root` is the root of the MPC tree, whose construction is explained in the following sections.
+* `mpc::Root` is the root of the MPC tree, whose construction is explained in the following section.
 
 ## MPC Tree Construction
 

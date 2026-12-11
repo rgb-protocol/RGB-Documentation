@@ -14,7 +14,7 @@ First, before describing how the commitment is actually embedded in a Taproot tr
         TAPRET_SCRIPT_COMMITMENT_PREFIX = 31 bytes                    MPC commitment + NONCE = 33 bytes
 ```
 
-Thus, the 64-byte `Tapret` commitment is an `Opret` commitment preceded by the 29 bytes of the `OP_RESERVED` operator, and the 1-byte `Nonce` (we will explain why it's used [later](tapret.md#nonce-optimization)).
+Thus, the 64-byte `Tapret` commitment is an `Opret` commitment preceded by the 29 bytes of the `OP_RESERVED` operator and followed by the 1-byte `Nonce` (we will explain why it's used [later](tapret.md#nonce-optimization)).
 
 In order to preserve the highest degree of implementation flexibility, privacy and scalability, **the Tapret scheme is designed to adapt to various cases in accordance with the user's bitcoin spending needs**. Specifically, we can distinguish the following Tapret scenarios:
 
