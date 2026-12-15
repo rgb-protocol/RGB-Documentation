@@ -104,9 +104,7 @@ The following operations are supported for the asset:
     inputs to a burn transition. The burn transition has no outputs, so allocations are
     always burned in full; to burn only part of an allocation, first transfer the desired
     amount to a separate allocation. The burned amounts are declared in the global states
-    `burnedAsset` and `burnedInflation`: when inputs of the corresponding type are burned,
-    the global state must be present, non-zero and equal to the sum of those inputs;
-    otherwise it must be absent. An optional `burnReason` (a 32-byte value) can also be
+    `burnedAsset` and `burnedInflation`. An optional `burnReason` (a 32-byte value) can also be
     recorded.
 
     This transition allows to prove to a third party that some right or a certain amount
